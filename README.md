@@ -1,5 +1,7 @@
 # Agent Memory Toolkit
 
+[![Version: v0.1.0](https://img.shields.io/badge/version-v0.1.0-blue)](https://github.com/zimingwu18/agent-memory-toolkit/releases/tag/v0.1.0) [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE) [![Tests](https://github.com/zimingwu18/agent-memory-toolkit/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/zimingwu18/agent-memory-toolkit/actions/workflows/ci.yml)
+
 **A reproducible toolkit for evaluating, diagnosing, and benchmarking long-term memory in LLM agents.**
 
 [简体中文](README.zh-CN.md) · [Quick start](#quick-start) · [Use your own agent](#use-your-own-agent) · [LoCoMo benchmark](benchmarks/locomo.md)

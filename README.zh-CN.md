@@ -1,5 +1,7 @@
 # Agent Memory Toolkit
 
+[![版本 v0.1.0](https://img.shields.io/badge/version-v0.1.0-blue)](https://github.com/zimingwu18/agent-memory-toolkit/releases/tag/v0.1.0) [![MIT 许可证](https://img.shields.io/badge/license-MIT-green)](LICENSE) [![自动测试](https://github.com/zimingwu18/agent-memory-toolkit/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/zimingwu18/agent-memory-toolkit/actions/workflows/ci.yml)
+
 **一套可复现的 LLM Agent 长期记忆评测工具。给结果打分，找出掉分的题，用同一批题比较不同记忆策略。**
 
 [English](README.md) · [快速开始](#快速开始) · [接入自己的 Agent](#接入自己的-agent) · [LoCoMo 基准报告](benchmarks/locomo.zh-CN.md)
