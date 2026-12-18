@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-memory-toolkit"
+version = "0.1.0"
+description = "Evaluate, diagnose, and benchmark long-term memory in LLM agents"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = []
+keywords = ["llm", "agent-memory", "retrieval", "evaluation"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.optional-dependencies]
+plots = ["matplotlib>=3.7,<4"]
+test = ["pytest>=7,<10"]
+
+[project.scripts]
+agent-memory = "agent_memory_toolkit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["agent_memory_toolkit*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

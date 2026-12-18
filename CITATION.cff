@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this toolkit and the original benchmarks used in your experiments."
+title: "Agent Memory Toolkit"
+type: software
+authors:
+  - name: "Agent Memory Toolkit contributors"
+version: 0.1.0
+license: MIT

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 128" role="img" aria-labelledby="title" xml:lang="zh-CN">
+  <title id="title">导出结果，再打分、查错和比较</title>
+  <rect x="0.5" y="0.5" width="919" height="127" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/>
+  <g font-family="'Segoe UI','Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" text-anchor="middle">
+    <rect x="18" y="23" width="197" height="82" rx="10" fill="#ffffff" stroke="#bcccdc"/>
+    <text x="116.5" y="57" fill="#1f2328" font-size="25" font-weight="600">导出结果</text>
+    <text x="116.5" y="83" fill="#526479" font-size="15">每题一行 JSON</text>
+    <path d="M222 64h17m-6-6 6 6-6 6" fill="none" stroke="#0969da" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="247" y="23" width="197" height="82" rx="10" fill="#ffffff" stroke="#bcccdc"/>
+    <text x="345.5" y="57" fill="#1f2328" font-size="25" font-weight="600">打分</text>
+    <text x="345.5" y="83" fill="#526479" font-size="15">答案与证据指标</text>
+    <path d="M451 64h17m-6-6 6 6-6 6" fill="none" stroke="#0969da" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="476" y="23" width="197" height="82" rx="10" fill="#ffffff" stroke="#bcccdc"/>
+    <text x="574.5" y="57" fill="#1f2328" font-size="25" font-weight="600">查错</text>
+    <text x="574.5" y="83" fill="#526479" font-size="15">看逐题报告</text>
+    <path d="M680 64h17m-6-6 6 6-6 6" fill="none" stroke="#0969da" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="705" y="23" width="197" height="82" rx="10" fill="#ffffff" stroke="#bcccdc"/>
+    <text x="803.5" y="57" fill="#1f2328" font-size="25" font-weight="600">比较</text>
+    <text x="803.5" y="83" fill="#526479" font-size="15">看同题分数变化</text>
+  </g>
+</svg>

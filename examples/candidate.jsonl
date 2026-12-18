@@ -1,0 +1,4 @@
+{"id":"demo-1","group":"dialogue-a","answer":"Tuesday","references":["Tuesday"],"evidence_ids":["e1"],"retrieved_ids":["e1","e2"],"prompt_tokens":120}
+{"id":"demo-2","group":"dialogue-a","answer":"blue","references":["blue"],"evidence_ids":["e3"],"retrieved_ids":["e3"],"prompt_tokens":125}
+{"id":"demo-3","group":"dialogue-b","answer":"train","references":["train"],"evidence_ids":["e6","e7"],"retrieved_ids":["e6","e7"],"prompt_tokens":118}
+{"id":"demo-4","group":"dialogue-b","answer":"12","references":["12"],"evidence_ids":["e9"],"retrieved_ids":["e9"],"prompt_tokens":114}

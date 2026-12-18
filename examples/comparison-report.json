@@ -1,0 +1,50 @@
+{
+  "summary": {
+    "questions": 4,
+    "groups": 2,
+    "baseline_token_f1": 0.25,
+    "candidate_token_f1": 1.0,
+    "paired_token_f1_delta": 0.75,
+    "paired_bootstrap_ci95": [
+      0.5,
+      1.0
+    ],
+    "resamples": 2000,
+    "seed": 42,
+    "outcomes": {
+      "improved": 3,
+      "degraded": 0,
+      "unchanged": 1
+    }
+  },
+  "cases": [
+    {
+      "id": "demo-1",
+      "group": "dialogue-a",
+      "baseline_f1": 1.0,
+      "candidate_f1": 1.0,
+      "delta_f1": 0.0
+    },
+    {
+      "id": "demo-2",
+      "group": "dialogue-a",
+      "baseline_f1": 0.0,
+      "candidate_f1": 1.0,
+      "delta_f1": 1.0
+    },
+    {
+      "id": "demo-3",
+      "group": "dialogue-b",
+      "baseline_f1": 0.0,
+      "candidate_f1": 1.0,
+      "delta_f1": 1.0
+    },
+    {
+      "id": "demo-4",
+      "group": "dialogue-b",
+      "baseline_f1": 0.0,
+      "candidate_f1": 1.0,
+      "delta_f1": 1.0
+    }
+  ]
+}

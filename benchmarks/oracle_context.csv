@@ -1,0 +1,5 @@
+model,context,questions,answer_f1
+Qwen3-4B,retrieved,60,0.18284846
+Qwen3-4B,oracle,60,0.41792992
+Qwen3-8B,retrieved,60,0.12614902
+Qwen3-8B,oracle,60,0.32494723

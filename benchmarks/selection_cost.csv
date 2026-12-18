@@ -1,0 +1,4 @@
+mode,questions,p50_seconds,mean_input_tokens,evidence_retention
+sequential,11,0.7808263,706.09090909,1.0
+batched,11,0.4648882,706.09090909,1.0
+joint,11,0.282175,358.09090909,1.0

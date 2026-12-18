@@ -1,0 +1,2 @@
+questions,replacements,original_f1,best_observed_f1,improvement_rate,delta_ci_low,delta_ci_high
+64,478,0.1996351,0.24616418,0.09375,0.00075758,0.09840368
