@@ -6,3 +6,4 @@ authors:
   - name: "Agent Memory Toolkit contributors"
 version: 0.1.0
 license: MIT
+repository-code: "https://github.com/zimingwu18/agent-memory-toolkit"

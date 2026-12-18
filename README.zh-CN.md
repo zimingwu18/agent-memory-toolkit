@@ -15,7 +15,14 @@
 
 ## 快速开始
 
-有 Python 3.10 或更新版本，在这个目录运行下面两条命令。示例可离线运行。
+用 Git 下载源码，也可以从 [Releases 页面](https://github.com/zimingwu18/agent-memory-toolkit/releases)下载源码 ZIP 并解压。
+
+```bash
+git clone https://github.com/zimingwu18/agent-memory-toolkit.git
+cd agent-memory-toolkit
+```
+
+用 Python 3.10 或更新版本，在源码目录运行下面两条命令。示例可离线运行。
 
 ```bash
 python -m agent_memory_toolkit score examples/baseline.jsonl --include-cases
@@ -67,4 +74,4 @@ python -m agent_memory_toolkit compare examples/baseline.jsonl examples/candidat
 
 随包提供一套在 LoCoMo 上跑出的汇总数据和画图脚本。可以查看证据召回、上下文长度、替换一条记忆和选择证据的耗时。五张图、对应 CSV 和复现图表的命令集中在[基准报告](benchmarks/locomo.zh-CN.md)。
 
-[贡献指南](CONTRIBUTING.md) · [MIT 许可证](LICENSE)
+[贡献指南](CONTRIBUTING.md) · [MIT 许可证](LICENSE) · [反馈问题](https://github.com/zimingwu18/agent-memory-toolkit/issues)

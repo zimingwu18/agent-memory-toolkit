@@ -20,6 +20,11 @@ classifiers = [
 plots = ["matplotlib>=3.7,<4"]
 test = ["pytest>=7,<10"]
 
+[project.urls]
+Repository = "https://github.com/zimingwu18/agent-memory-toolkit"
+Issues = "https://github.com/zimingwu18/agent-memory-toolkit/issues"
+Releases = "https://github.com/zimingwu18/agent-memory-toolkit/releases"
+
 [project.scripts]
 agent-memory = "agent_memory_toolkit.cli:main"
 

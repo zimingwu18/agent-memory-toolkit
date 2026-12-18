@@ -15,7 +15,14 @@
 
 ## Quick start
 
-Run these commands from this folder with Python 3.10 or newer. The examples work offline.
+Get the source code using Git or download a ZIP from the [Releases page](https://github.com/zimingwu18/agent-memory-toolkit/releases).
+
+```bash
+git clone https://github.com/zimingwu18/agent-memory-toolkit.git
+cd agent-memory-toolkit
+```
+
+Run these commands from the source folder with Python 3.10 or newer. The examples work offline.
 
 ```bash
 python -m agent_memory_toolkit score examples/baseline.jsonl --include-cases
@@ -67,4 +74,4 @@ The smallest record looks like this:
 
 The toolkit ships with aggregate LoCoMo results and a script for rebuilding the charts. Explore evidence recall, context length, single-memory replacements, and selection time in the [benchmark report](benchmarks/locomo.md), along with all five charts and their CSVs.
 
-[Contributing](CONTRIBUTING.md) · [MIT license](LICENSE)
+[Contributing](CONTRIBUTING.md) · [MIT license](LICENSE) · [Report an issue](https://github.com/zimingwu18/agent-memory-toolkit/issues)
